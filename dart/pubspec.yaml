@@ -1,6 +1,6 @@
 name: apiverve_randompun
 description: "Random Pun retrieves a random pun and its topic category on every request. Each call supplies the full pun text, with paid plans adding an additional humor rating score."
-version: 1.2.6
+version: 1.2.7
 homepage: https://apiverve.com/marketplace/randompun?utm_source=dart&utm_medium=referral&utm_content=homepage
 repository: https://github.com/apiverve/randompun-api/tree/main/dart
 
